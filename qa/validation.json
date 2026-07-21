@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "format": "WEBP",
+  "mode": "RGBA",
+  "columns": 8,
+  "rows": 11,
+  "cellWidth": 192,
+  "cellHeight": 208,
+  "width": 1536,
+  "height": 2288,
+  "spriteVersionNumber": 2,
+  "transparentRgbResiduePixels": 0,
+  "chromaDespill": "pass",
+  "atlasValidation": "pass",
+  "directionBlindReview": "pass",
+  "finalVisualQa": "pass",
+  "errors": [],
+  "warnings": [
+    "Three intermediate-direction secondary-axis cues were accepted as reviewed warnings; all four cardinal directions passed."
+  ]
+}
