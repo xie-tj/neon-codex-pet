@@ -1,6 +1,6 @@
 # neon-codex-pet
 
-`neon` is a warm, thoughtful animated pet for Codex: a golden explorer with emerald eyes and a deep-blue scarf vest.
+`Lev-neon` (`id: lev-neon`) is a warm, thoughtful animated pet for Codex: a golden explorer with emerald eyes and a deep-blue scarf vest.
 
 It includes the complete Codex v2 animation contract:
 
@@ -11,20 +11,20 @@ It includes the complete Codex v2 animation contract:
 - transparent WebP output
 - `spriteVersionNumber: 2`
 
-![neon animation contact sheet](assets/contact-sheet.png)
+![Lev-neon animation contact sheet](assets/contact-sheet.png)
 
 ## Install
 
 Clone the repository directly into the Codex custom-pet directory:
 
 ```bash
-git clone https://github.com/xie-tj/neon-codex-pet.git ~/.codex/pets/neon
+git clone https://github.com/xie-tj/neon-codex-pet.git ~/.codex/pets/lev-neon
 ```
 
 Alternatively, copy `pet.json` and `spritesheet.webp` into:
 
 ```text
-~/.codex/pets/neon/
+~/.codex/pets/lev-neon/
 ```
 
 Restart or refresh Codex if the pet does not appear immediately.
